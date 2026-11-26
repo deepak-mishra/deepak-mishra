@@ -1,6 +1,6 @@
 ## Deepak Mishra
 
-Frontend and full-stack engineer in Germany. I've been building for the web since 2008 and leading frontend teams since 2015, on apps used by more than 20 million customers.
+Frontend and full-stack engineer in Germany. I've been building for the web since 2008 and leading frontend teams and codebases since 2015, on apps used by more than 20 million customers.
 
 Most of my work code is private, so the repos here are older experiments. What I care about these days:
 
