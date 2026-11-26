@@ -1,45 +1,15 @@
-# Deepak · Lead Full-Stack Engineer · 
+## Deepak Mishra
 
-> One engineer. Full-stack depth. AI-accelerated output.
+Frontend and full-stack engineer in Germany. I've been building for the web since 2008 and leading frontend teams since 2015, on apps used by more than 20 million customers.
 
-10+ years building web applications for tens of millions of users across fintech, banking, and e-commerce. Today I pair that experience with AI-native workflows — using Claude Code and Cursor to ship in hours what used to take a team a week.
+Most of my work code is private, so the repos here are older experiments. What I care about these days:
 
-**Available for senior engineering engagements.**
+- **Performance you can measure.** On a high-traffic Angular app I took Largest Contentful Paint from about 4s to 1.8s and cut the JavaScript bundle by 40%, which took the Lighthouse performance score to 92. [How I did it](https://www.deepakmishra.com/blog/cut-lcp-angular-app)
+- **Design systems teams actually use.** Shared Storybook libraries, clear conventions and components that are easier to use than to rewrite. [Why Storybook isn't enough](https://www.deepakmishra.com/blog/design-system-adoption)
+- **Reviewing AI-written code.** I use Claude Code and Cursor every day, and review what they produce like it came from a confident new hire. [What they get wrong in PRs](https://www.deepakmishra.com/blog/reviewing-ai-generated-prs)
 
----
+**Stack:** TypeScript, Angular, RxJS, Nx, React, Next.js, Node.js, Express, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, GitHub Actions
 
-### What I deliver
+Open to senior and lead frontend roles in Munich or remote in Germany.
 
-| | |
-|---|---|
-| **Full-Stack Engineering** | Angular v20, React, Next.js, Node.js, Python/FastAPI — owned end to end |
-| **AI Integration** | LLM pipelines, RAG, Claude Code, Cursor, OpenAI API — in production |
-| **Performance** | LCP 4s → 1.8s · 40% smaller JS bundles · Lighthouse 92+ |
-| **Scale** | 20M+ users served · Nx monorepos · Docker · Kubernetes |
-
----
-
-### Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-
----
-
-**[deepakmishra.com](https://deepakmishra.com)** · **[Book a call](https://calendly.com/deepakmishra)** · [LinkedIn](https://linkedin.com/in/ptdeepakmishra) · [hello@deepakmishra.com](mailto:hello@deepakmishra.com)
+[deepakmishra.com](https://www.deepakmishra.com) · [LinkedIn](https://www.linkedin.com/in/ptdeepakmishra) · [hello@deepakmishra.com](mailto:hello@deepakmishra.com)
