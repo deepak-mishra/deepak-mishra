@@ -41,18 +41,6 @@ Full-stack software engineer with 10+ years in fintech and banking. I build Reac
 
 How I got the first three: [How I cut LCP from 4s to 1.8s](https://www.deepakmishra.com/blog/cut-lcp-angular-app).
 
-### Start here
-
-📘 **[React best practices](https://github.com/deepak-mishra/react-best-practices)**: a free book on how React renders, why it re-renders and how to fix it. React 19 and the Compiler, 10 chapters, every claim backed by a passing test.
-
-Writing from real projects:
-
-- [AI PRs look cleaner than human ones. That's what makes them harder to review.](https://www.deepakmishra.com/blog/reviewing-ai-generated-prs)
-- [How I cut LCP from 4s to 1.8s on a high-traffic Angular app](https://www.deepakmishra.com/blog/cut-lcp-angular-app)
-- [The design system adoption problem: why Storybook isn't enough](https://www.deepakmishra.com/blog/design-system-adoption)
-
-Most of my work code is private, so the other repos here are older experiments.
-
 ### Skills and tools
 
 I've also shipped Vue, Java, PHP, Python and Go code, so I find my way around a new codebase fast.
@@ -74,6 +62,18 @@ I've also shipped Vue, Java, PHP, Python and Go code, so I find my way around a 
 | Domain | Fintech and banking, loan and credit comparison, open banking, regulated high-traffic platforms |
 
 </details>
+
+### Start here
+
+📘 **[React best practices](https://github.com/deepak-mishra/react-best-practices)**: a free book on how React renders, why it re-renders and how to fix it. React 19 and the Compiler, 10 chapters, every claim backed by a passing test.
+
+Writing from real projects:
+
+- [AI PRs look cleaner than human ones. That's what makes them harder to review.](https://www.deepakmishra.com/blog/reviewing-ai-generated-prs)
+- [How I cut LCP from 4s to 1.8s on a high-traffic Angular app](https://www.deepakmishra.com/blog/cut-lcp-angular-app)
+- [The design system adoption problem: why Storybook isn't enough](https://www.deepakmishra.com/blog/design-system-adoption)
+
+Most of my work code is private, so the other repos here are older experiments.
 
 ### Hiring?
 
